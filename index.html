@@ -1,89 +1,62 @@
 <!DOCTYPE html>
-<html lang="id">
-
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bioskop Online</title>
+  <title>Navbar</title>
   <link rel="stylesheet" href="./assets/style/style.css">
 </head>
-
 <body>
-  <header>
-    <div class="logo">RNDM FILMS</div>
-    <nav>
-      <a href="#">Movies</a>
-      <a href="#">Coming Soon</a>
-      <a href="#">Events</a>
-      <a href="#">Promotions</a>
-      <a href="#">Contact</a>
-    </nav>
-    <a class="buy-btn">Buy Ticket</a>
-  </header>
+  <nav class="navbar">
+    <a href="#top" class="logo">
+      <img src="./assets/img/loading.png" alt="logo" class="logo-img">
+    </a>
 
-  <section class="movies">
-    <h2>Opening This Week</h2>
-    <div class="movie-grid">
-      <div class="movie-card">
-        <img src="./assets/img/assasa.jpeg" alt="F1">
-        <div class="overlay">
-          <h3>F1 The Movie</h3>
-          <p>Action</p>
+    <ul class="nav-links">
+      <li><a href="#top">Ticket</a></li>
+      <li><a href="#about">Movies</a></li>
+      <li><a href="#services">Schedule</a></li>
+      <li><a href="#work">Upcoming</a></li>
+      <li><a href="#contact">Trending</a></li>
+    </ul>
 
-          <button class="cssbuttons-io-button">
-            Get started
-            <div class="icon">
-              <svg height="24" width="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0 0h24v24H0z" fill="none"></path>
-                <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z"
-                  fill="currentColor"></path>
-              </svg>
-            </div>
-          </button>
-        </div>
-      </div>
-      <div class="movie-card">
-        <img src="./assets/img/Superman Poster!.jpeg" alt="Superman">
-        <div class="overlay">
-          <h3>Superman</h3>
-          <p>Action</p>
+    <div class="nav-button">
+      <a href="#contact" class="buy-btn">
+        Buy Tickets
+        <img src="./assets/img/arrow-icon.png" alt="arrow" class="arrow-icon">
+      </a>
+    </div>
+  </nav>
 
-          <button class="cssbuttons-io-button">
-            Buy Tickets
-            <div class="icon">
-              <svg height="24" width="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0 0h24v24H0z" fill="none"></path>
-                <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z"
-                  fill="currentColor"></path>
-              </svg>
-            </div>
-          </button>
-        </div>
-      </div>
-      <div class="movie-card">
-        <img src="./assets/img/Warfare (2025).jpeg" alt="Warfare">
-       <div class="overlay">
-          <h3>Warfare</h3>
-          <p>Action</p>
-
-          <button class="cssbuttons-io-button">
-            Buy Tickets
-            <div class="icon">
-              <svg height="24" width="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0 0h24v24H0z" fill="none"></path>
-                <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z"
-                  fill="currentColor"></path>
-              </svg>
-            </div>
-          </button>
+   <div class="dashboard-container">
+    
+    <div class="dashboard-card">
+      <div class="dashboard-image-wrapper">
+        <img src="./assets/img/greenbook.jpeg" alt="greenbook" class="dashboard-image">
+        <div class="dashboard-overlay">
+          <a href="./page/form.html" class="dashboard-btn">Buy Ticket</a>
         </div>
       </div>
     </div>
-  </section>
 
-  <footer>
-    <p>© 2025 RNDM FILMS. All Rights Reserved.</p>
-  </footer>
+    <div class="dashboard-card">
+      <div class="dashboard-image-wrapper">
+        <img src="./assets/img/supratman.jpeg" alt="supratman" class="dashboard-image">
+        <div class="dashboard-overlay">
+          <a href="./page/form.html" class="dashboard-btn">Buy Ticket</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="dashboard-card">
+      <div class="dashboard-image-wrapper">
+        <img src="./assets/img/prisoners.jpeg" alt="prisoners" class="dashboard-image">
+        <div class="dashboard-overlay">
+          <a href="./page/form.html" class="dashboard-btn">Buy Ticket</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
 </body>
-
 </html>

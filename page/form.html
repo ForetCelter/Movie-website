@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pemesanan Tiket</title>
+  <link rel="stylesheet" href="../assets/style/style.css">
+</head>
+<body>
+  <div class="ticket-form-container">
+    <h2 class="ticket-title">Form Pemesanan Tiket</h2>
+
+    <form id="ticketForm" class="ticket-form">
+      <label>Nama:</label>
+      <input type="text" id="nama" class="ticket-input" />
+      <p id="error-nama" class="ticket-error"></p>
+
+      <label>Email:</label>
+      <input type="email" id="email" class="ticket-input" />
+      <p id="error-email" class="ticket-error"></p>
+
+      <label>Pilih Film:</label>
+      <select id="film" class="ticket-input">
+        <option value="">-- Pilih Film --</option>
+        <option value="greenbook">Green Book</option>
+        <option value="superman">Superman</option>
+        <option value="prisoners">Prisoners</option>
+      </select>
+
+      <label>Jumlah Tiket (1–10):</label>
+      <input type="number" id="jumlah" class="ticket-input" min="1" max="10" />
+      <p id="error-jumlah" class="ticket-error"></p>
+
+      <p id="total-harga" class="ticket-total">Total Harga: Rp 0</p>
+
+      <button type="submit" class="ticket-btn">Pesan</button>
+    </form>
+  </div>
+
+  <script src="../script/script.js"></script>
+</body>
+</html>
